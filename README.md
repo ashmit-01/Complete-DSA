@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/ashmit-01/Complete-DSA/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/ashmit-01/Complete-DSA/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/ashmit-01/Complete-DSA/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/ashmit-01/Complete-DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/ashmit-01/Complete-DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/ashmit-01/Complete-DSA/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/ashmit-01/Complete-DSA/tree/master/0066-plus-one) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/ashmit-01/Complete-DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ashmit-01/Complete-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/ashmit-01/Complete-DSA/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/ashmit-01/Complete-DSA/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/ashmit-01/Complete-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/ashmit-01/Complete-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/ashmit-01/Complete-DSA/tree/master/0169-majority-element) |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/ashmit-01/Complete-DSA/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/ashmit-01/Complete-DSA/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/ashmit-01/Complete-DSA/tree/master/0014-longest-common-prefix) |
+| [0049-group-anagrams](https://github.com/ashmit-01/Complete-DSA/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/ashmit-01/Complete-DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/ashmit-01/Complete-DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/ashmit-01/Complete-DSA/tree/master/0344-reverse-string) |
@@ -151,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/ashmit-01/Complete-DSA/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/ashmit-01/Complete-DSA/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/ashmit-01/Complete-DSA/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/ashmit-01/Complete-DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/ashmit-01/Complete-DSA/tree/master/0229-majority-element-ii) |
